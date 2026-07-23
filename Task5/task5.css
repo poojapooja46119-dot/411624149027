@@ -1,0 +1,22 @@
+
+.hero{
+    background:#fdbd0d;
+    padding:100px 20px;
+}
+
+.card{
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+footer i{
+    cursor:pointer;
+}
+
+footer i:hover{
+    color:yellow;
+}
