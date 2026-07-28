@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Fetch App</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: blue;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: darkblue;
+    }
+
+    #status {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      width: 300px;
+      margin: 10px auto;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>User Data</h2>
+
+  <button onclick="loadUsers()">Load Users</button>
+
+  <p id="status"></p>
+  <div id="output"></div>
+
+  <script src="test2.js"></script>
+
+</body>
+</html>
